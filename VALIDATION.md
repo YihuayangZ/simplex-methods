@@ -62,12 +62,22 @@ The self-dual terminal endpoint is feasible for the perturbed problem. Its certi
 
 README and the submission ZIP were updated. GitHub Pages configuration is unchanged: checks run on pushes and pull requests, and deployment is restricted to main, publishing only index.html and .nojekyll.
 
-The ZIP was checked for integrity and inclusion of all ten project files, including hidden configuration; its notebook and HTML match the project files. The public repository is https://github.com/YihuayangZ/simplex-methods. GitHub Pages uses the GitHub Actions source. Initial deployment and live verification are in progress; no email was sent.
+The ZIP was checked for integrity and inclusion of all ten project files, including hidden configuration; its contents match the project files. The public repository is https://github.com/YihuayangZ/simplex-methods. GitHub Pages uses the GitHub Actions source. Deployment and live verification succeeded; no email was sent.
 
 ## Author correction and publication preparation
 
 The author line is XINZHU LENG and YIHUAYANG ZHAO, preserving the original name order. Only the author-specific LEN spelling was corrected; no global code replacement was used. README, the notebook introduction, and the generated page now credit both authors. XINZHU LENG links to https://github.com/lengxinzhu317.
 
-After the attribution update, all 36 notebook assertions, JavaScript syntax, and fresh-export equality passed. The upload allowlist consists only of the ten project files below. It excludes the professor’s email screenshot and unrelated personal/course files.
+After the attribution update, all 36 notebook assertions, JavaScript syntax, and fresh-export equality passed. The ten-file upload allowlist is: .gitattributes, .gitignore, .nojekyll, .github/workflows/pages.yml, README.md, VALIDATION.md, requirements.txt, scripts/build.py, simplex_bounds.ipynb, and index.html. It excludes the professor’s email screenshot and unrelated personal/course files.
 
-GitHub account confirmed: YihuayangZ. After checking that no same-name project existed, the public simplex-methods repository was created. The collaborator invitation for lengxinzhu317 was sent successfully; GitHub reports Pending Invite, awaiting her response. Pages is configured for GitHub Actions. The README demo URL remains marked pending until the first deployment is verified.
+GitHub account confirmed: YihuayangZ. After checking that no same-name project existed, the public simplex-methods repository was created. The collaborator invitation for lengxinzhu317 was sent successfully; GitHub reports Pending Invite, awaiting her response. README links to the published demo.
+
+## Live publication verification
+
+Verified on December 13, 2026 at https://yihuayangz.github.io/simplex-methods/ in the in-app browser. The first [Pages workflow run](https://github.com/YihuayangZ/simplex-methods/actions/runs/49173357257) completed successfully, including build checks and deployment.
+
+- The live page loaded the presentation and both corrected author names; XINZHU LENG links to the requested GitHub profile.
+- All three self-dual presets loaded. The slider at μ = 5 showed x(5) = (50, 15, 0, 0, 40, 0); numeric mode showed 275 and symbolic mode restored μ expressions.
+- Both original-LP certificate buttons displayed their expected contradictory equations. Closing inspection and returning to the previous basis restored the normal walkthrough.
+- The deployed dual-simplex infeasible preset reached Step 7 and displayed the contradiction x₃ + x₄ = −2 with nonnegative slacks.
+- No browser errors or warnings were reported during the checked interactions. The fuller local interaction matrix above was verified before publication; the published notebook and HTML match those checked files.

@@ -6,7 +6,8 @@ Interactive illustrations of simplex with variable bounds, dual simplex, and sel
 **Course:** ISyE 6661 — Linear Optimization, Georgia Institute of Technology  
 **Instructor:** Craig A. Tovey
 
-**Live demo (publication pending):** [GitHub Pages](https://yihuayangz.github.io/simplex-methods/)
+**Live demo:** [GitHub Pages](https://yihuayangz.github.io/simplex-methods/)  
+**Source:** [YihuayangZ/simplex-methods](https://github.com/YihuayangZ/simplex-methods)
 
 ## Run
 
@@ -47,9 +48,9 @@ See [VALIDATION.md](VALIDATION.md) for verification results.
 
 ## GitHub Pages
 
-Upload this folder's contents to the root of a GitHub repository with a `main` branch. In **Settings → Pages → Build and deployment**, select **GitHub Actions**. Push to `main` or run the **Pages** workflow manually. Pull requests run checks without deploying.
+GitHub Pages is enabled with **GitHub Actions** as its source. Push to `main` or run the **Pages** workflow manually to update the live demo. Pull requests run checks without deploying.
 
-The workflow checks the notebook export and publishes only `index.html` and `.nojekyll`. GitHub provides the live URL in the deployment summary. No repository-specific URL or credentials are embedded in the project.
+The workflow checks the notebook export and publishes only `index.html` and `.nojekyll`. GitHub provides the live URL in the deployment summary. No credentials are embedded in the project.
 
 ## Reference
 
