@@ -850,7 +850,7 @@ function sdCertificate(f){
     '<p><b>Certificate inspection only.</b> These are the final basis equations evaluated at μ = 0, not a feasible solution or a parameter-iteration step. The walkthrough below retains its selected basis and parameter.</p>'+
     '<h3>Final-basis constraint rows at μ = 0</h3>'+sdTable(f,0,{certificate:true})+
     '<div class="sd-equations">'+equation+'</div>'+
-    '<p>The highlighted row requires a nonzero sum of nonnegative multiples of nonnegative variables to equal <b>'+n(proof.rhs)+'</b>, a strictly negative number. This contradiction proves the original LP is infeasible; it has no feasible solution or optimal objective value.</p>'+
+    '<p>The highlighted row requires a sum of nonnegative terms to equal <b>'+n(proof.rhs)+'</b>, a strictly negative number. This contradiction proves the original LP is infeasible; it has no feasible solution or optimal objective value.</p>'+
     '<button data-sd="close-certificate">Close certificate inspection</button>';
 }
 function sdDecision(f){
